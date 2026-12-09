@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faceless Data Engine</title>
+    <script>
+        const activeEmails = [
+            'amenarts521@gmail.com'
+        ];
+
+        function isEmailOnList(email) {
+            if (!email || typeof email !== 'string') return false;
+            const cleanEmail = email.trim().toLowerCase();
+            return activeEmails.some(entry => entry.trim().toLowerCase() === cleanEmail);
+        }
+
+        function getEmailList() {
+            return [...activeEmails];
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>
